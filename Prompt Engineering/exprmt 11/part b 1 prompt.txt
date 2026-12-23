@@ -1,0 +1,19 @@
+youre a senior python software developr with specialty in security protocols.your task is to generate a python function for processing user authentication data and ensuring security best practises.
+
+create a login_validation() function that:
+1.takes email & password as parameters.
+2.validates the email and password.
+3.hash the password uding bcrypt so that password is unable to understand.
+4.to prevent the brute force attack keep countermeasures like rate limiting and blocking.
+5.it should have latest security guidelines.
+6.it should give error messages for invalid inputs, appropriate ones. it should handle everything properly using try catch block.
+7.consider probable injections in the input fields so, prevent those inputs.
+8. the login_validation() function should do all this perfectly without any weak points,or any loopholes possible,immutable to any attacks, generate that kind of code.
+9. dont give any explanation, just generate the code, after the code generation, explain what does the entire program does in s brief manner.
+10. implement protection against race conditions and concurrent login attempts so that multiple login requests cannot bypass rate limiting, failure counters, or account blocking.
+11. ensure proper validation of stored bcrypt hashes and handle corrupted, invalid, or unsupported password hashes safely without crashing the authentication process.
+12. implement secure password hash upgrading whenever the bcrypt security rounds are updated, ensuring that passwords are rehashed only after successful authentication.
+13. include proper unit testing for all possible edge cases like SQL injection attempts, invalid inputs, brute force attacks, concurrent login requests, database failures, and rate limiter failures.
+14. ensure that the entire implementation follows the latest OWASP authentication and password storage security guidelines and NIST recommendations. also identify any external dependencies or infrastructure required to implement these security features.
+
+
